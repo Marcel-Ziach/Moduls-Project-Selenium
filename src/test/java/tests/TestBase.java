@@ -55,8 +55,6 @@ public class TestBase {
                 throw new RuntimeException("Browser not supported: " + browser);
         }
 
-        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
-
         driver.get(url);
 
     }
